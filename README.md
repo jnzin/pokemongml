@@ -31,6 +31,28 @@ Se ele cortou no meio, peça *"continue de onde parou"*, ou peça só o **trecho
 
 > 💡 Pra mudanças pequenas, é mais seguro pedir ao Gemini **só o trecho alterado** em vez do arquivo inteiro.
 
+> 🛠️ **Você não precisa saber nem instalar git.** Tudo é feito aqui no site do GitHub: abrir o `index.html`, clicar no lápis ✏️, colar e clicar em *Commit changes*.
+
+## 🤖 Prompt pronto pro Gemini (cole isto PRIMEIRO)
+
+Antes de pedir qualquer mudança, cole o texto abaixo no Gemini. Ele ensina o Gemini a devolver o arquivo do jeito certo (completo, sem cortar). Depois é só colar o `index.html` e dizer o que quer mudar.
+
+```text
+Você vai me ajudar a editar um joguinho de navegador. Antes de tudo, entenda as regras:
+
+1. O jogo inteiro é UM único arquivo chamado index.html (HTML, CSS e JavaScript juntos). Não tem build nem bibliotecas externas. As imagens ficam numa pasta assets/ à parte — você NÃO precisa mexer nelas.
+
+2. Eu vou colar o conteúdo atual do index.html. Quando eu pedir uma mudança, você deve SEMPRE me devolver o arquivo index.html COMPLETO e já atualizado, do começo (<!DOCTYPE html>) até o fim (</html>).
+
+3. NUNCA resuma, NUNCA corte e NUNCA escreva coisas como "resto do código continua igual" ou "// ... sem alterações". Eu vou colar o arquivo inteiro de volta substituindo tudo, então preciso dele completo.
+
+4. O arquivo é grande (~8.600 linhas). Se não couber em uma resposta, continue em várias respostas até terminar em </html>, sem pular nada. Quando eu disser "continua", siga exatamente de onde parou.
+
+5. Mexa só no que eu pedir. Não mude o visual, as regras do jogo nem o balanceamento sem eu pedir. Mantenha os comentários em português e as seções do arquivo (CONFIG DE CORES, VISUAL, TELAS, MOTOR, INÍCIO).
+
+Se entendeu, responda só "Entendi, pode colar o index.html e me dizer a mudança" e espere eu colar.
+```
+
 ## 🗂️ Como o `index.html` é organizado
 
 De cima pra baixo, com comentários em português:
