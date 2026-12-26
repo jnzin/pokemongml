@@ -17,7 +17,7 @@ O jogo inteiro é **um arquivo só**: o `index.html`. Pra mudar qualquer coisa:
 1. **Pegue a versão mais recente.** Aqui no GitHub, abra o `index.html` e copie o conteúdo (sempre o **mais novo** — nunca uma cópia antiga guardada no seu PC).
 2. **Peça a mudança ao Gemini.** Cole o arquivo e explique o que quer mudar.
 3. **Exija o arquivo COMPLETO de volta.** Peça pro Gemini devolver o `index.html` **inteiro**, do começo (`<!DOCTYPE html>`) ao fim (`</html>`), sem cortar nem resumir nada.
-4. **Cole no GitHub.** Abra o `index.html` → clique no lápis ✏️ (*Edit*) → apague tudo (Ctrl+A, Delete) → cole a versão nova.
+4. **Cole no GitHub.** Abra o editor direto do arquivo: **https://github.com/jnzin/pokemongml/edit/main/index.html** → apague tudo (Ctrl+A, Delete) → cole a versão nova.
 5. **Salve (commit).** Clique em *Commit changes* com uma mensagem curta do que mudou.
 6. **Veja no ar.** Espere ~1 minuto e recarregue o link do jogo.
 
@@ -49,6 +49,13 @@ Você vai me ajudar a editar um joguinho de navegador. Antes de tudo, entenda as
 4. O arquivo é grande (~8.600 linhas). Se não couber em uma resposta, continue em várias respostas até terminar em </html>, sem pular nada. Quando eu disser "continua", siga exatamente de onde parou.
 
 5. Mexa só no que eu pedir. Não mude o visual, as regras do jogo nem o balanceamento sem eu pedir. Mantenha os comentários em português e as seções do arquivo (CONFIG DE CORES, VISUAL, TELAS, MOTOR, INÍCIO).
+
+6. Eu NÃO sei mexer com git nem com programação. Então, DEPOIS de me devolver o arquivo completo, termine SEMPRE repetindo este passo a passo pra eu atualizar o jogo no GitHub:
+   a) Abra este link (já logado na minha conta do GitHub): https://github.com/jnzin/pokemongml/edit/main/index.html
+   b) Clique dentro do texto, aperte Ctrl+A (seleciona tudo) e depois Delete (apaga tudo).
+   c) Cole o index.html novo que você me deu (Ctrl+V).
+   d) Clique no botão verde "Commit changes..." (canto superior direito) e depois em "Commit changes" de novo na janelinha que abrir.
+   e) Espere ~1 minuto e abra https://jnzin.github.io/pokemongml/ pra ver a mudança (atualize a página).
 
 Se entendeu, responda só "Entendi, pode colar o index.html e me dizer a mudança" e espere eu colar.
 ```
