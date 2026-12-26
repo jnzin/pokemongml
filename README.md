@@ -35,10 +35,22 @@ Se ele cortou no meio, peça *"continue de onde parou"*, ou peça só o **trecho
 
 ## 🤖 Prompt pronto pro Gemini (cole isto PRIMEIRO)
 
-Antes de pedir qualquer mudança, cole o texto abaixo no Gemini. Ele ensina o Gemini a devolver o arquivo do jeito certo (completo, sem cortar). Depois é só colar o `index.html` e dizer o que quer mudar.
+Antes de pedir qualquer mudança, cole o texto abaixo no Gemini. Ele primeiro pergunta se o Gemini consegue mexer no repositório sozinho e, se não conseguir, ensina o jeito certo de copiar e colar (sempre o arquivo completo). Depois é só seguir o que o Gemini responder.
 
 ```text
-Você vai me ajudar a editar um joguinho de navegador. Antes de tudo, entenda as regras:
+Você vai me ajudar a editar um joguinho de navegador que fica guardado no GitHub.
+
+PRIMEIRO, uma pergunta importante — responda com sinceridade:
+Você consegue se conectar DIRETO a um repositório do GitHub (ler os arquivos, editar e enviar as alterações/commit por conta própria, usando alguma ferramenta, extensão ou integração sua)?
+
+➡️ SE VOCÊ CONSEGUE: vamos pelo jeito direto. Os dados são:
+- Repositório: https://github.com/jnzin/pokemongml
+- Arquivo principal: index.html (branch main)
+- Site do jogo (pra conferir depois): https://jnzin.github.io/pokemongml/
+- Minha conta do GitHub: Bunitolol (sou colaborador com permissão de escrita)
+Me diga o que você precisa que eu autorize ou conecte. Depois, quando eu pedir uma mudança, você mesmo edita o index.html e publica (commit) no repositório, e me avisa pra eu conferir no site.
+
+➡️ SE VOCÊ NÃO CONSEGUE FAZER ISSO SOZINHO: tudo bem, a gente usa o método de copiar e colar. Nesse caso, entenda as regras:
 
 1. O jogo inteiro é UM único arquivo chamado index.html (HTML, CSS e JavaScript juntos). Não tem build nem bibliotecas externas. As imagens ficam numa pasta assets/ à parte — você NÃO precisa mexer nelas.
 
@@ -57,7 +69,7 @@ Você vai me ajudar a editar um joguinho de navegador. Antes de tudo, entenda as
    d) Clique no botão verde "Commit changes..." (canto superior direito) e depois em "Commit changes" de novo na janelinha que abrir.
    e) Espere ~1 minuto e abra https://jnzin.github.io/pokemongml/ pra ver a mudança (atualize a página).
 
-Se entendeu, responda só "Entendi, pode colar o index.html e me dizer a mudança" e espere eu colar.
+Então me responda primeiro: você consegue editar e publicar direto no GitHub, ou vamos de copiar e colar? Se for copiar e colar, é só avisar que eu já colo o index.html aqui.
 ```
 
 ## 🗂️ Como o `index.html` é organizado
