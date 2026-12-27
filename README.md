@@ -78,3 +78,5 @@ De cima pra baixo, com comentários em português:
 - **INÍCIO / SAVE** — configuração do save.
 
 As imagens dos Pokémon ficam na pasta `assets/` — não precisa mexer nelas pra editar o jogo.
+
+<!-- Teste de publicação pelo Claude (bunitolol) -->
